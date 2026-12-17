@@ -8,7 +8,7 @@ public class CreateOrg {
 	public void createOrganisation() {
 		System.out.println("org created");
 	}
-
+	@Test
 	public void modifyOrganisation() {
 		System.out.println("org modified");
 	}
