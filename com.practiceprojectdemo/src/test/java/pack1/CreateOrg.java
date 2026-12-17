@@ -10,6 +10,6 @@ public class CreateOrg {
 	}
 	@Test
 	public void modifyOrganisation() {
-		System.out.println("org modified");
+		System.out.println("organisation modified");
 	}
 }
